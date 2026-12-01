@@ -1,47 +1,291 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TCP Y UDP</title>
-    
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
-    rel="stylesheet">
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js">
-  </script>
+    <title>TCP y UDP</title>
+
+    <link rel="icon" href="img/Principal.jpg">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#">Navegacion</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarNavDropdown">
-      <ul class="navbar-nav">
-        <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#">Inicio</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">TCP</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">UDP</a>
-        </li>
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-           Comparacion
-          </a>
-          <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Action</a></li>
-            <li><a class="dropdown-item" href="#">Another action</a></li>
-            <li><a class="dropdown-item" href="#">integrantes</a></li>
-          </ul>
-        </li>
-      </ul>
-    </div>
-  </div>
-</nav>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-personalizada">
+
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="index.html">
+
+                <img src="img/Principal.jpg"
+                    width="45"
+                    height="45"
+                    alt="Logotipo"
+                    class="rounded">
+
+                TCP y UDP
+
+            </a>
+
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="pags/tcp.html">
+                            TCP
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="pags/udp.html">
+                            UDP
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="pags/comparacion.html">
+                            Comparación
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="pags/integrantes.html">
+                            Integrantes
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <img src="img/unid.jpg"
+                height="45"
+                alt="Logotipo de UNID"
+                class="rounded ms-3">
+
+        </div>
+
+    </nav>
+
+    <main>
+
+        <section class="bienvenida container text-center mt-5">
+
+            <h1 class="titulo-principal">
+                Bienvenidos a TCP y UDP
+            </h1>
+
+            <p class="texto-bienvenida">
+                Aprende de forma sencilla cómo funcionan estos protocolos.
+            </p>
+
+        </section>
+
+        <section id="carrusel"
+            class="carousel slide container mt-4">
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+
+                    <img src="img/comparacion.png"
+                        class="d-block w-100 imagen-inicio rounded shadow"
+                        alt="Comparación entre TCP y UDP">
+
+                </div>
+
+                <div class="carousel-item">
+
+                    <img src="img/simudos.gif"
+                        class="d-block w-100 imagen-inicio rounded shadow"
+                        alt="Simulación de TCP y UDP">
+
+                </div>
+
+                <div class="carousel-item">
+
+                    <img src="img/fotou.jpg"
+                        class="d-block w-100 imagen-inicio rounded shadow"
+                        alt="Representación de TCP">
+
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev"
+                type="button"
+                data-bs-target="#carrusel"
+                data-bs-slide="prev">
+
+                <span class="carousel-control-prev-icon"></span>
+
+            </button>
+
+            <button class="carousel-control-next"
+                type="button"
+                data-bs-target="#carrusel"
+                data-bs-slide="next">
+
+                <span class="carousel-control-next-icon"></span>
+
+            </button>
+
+        </section>
+
+        <section class="container mt-5 mb-5">
+
+            <h2 class="text-center titulo-seccion">
+                Conoce nuestro proyecto
+            </h2>
+
+            <div class="row mt-4 g-4">
+
+                <div class="col-md-3">
+
+                    <div class="card tarjeta text-center h-100">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                TCP
+                            </h5>
+
+                            <p class="card-text">
+                                Protocolo seguro y confiable.
+                            </p>
+
+                            <a href="pags/tcp.html"
+                                class="btn btn-personalizado">
+
+                                Ver TCP
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="card tarjeta text-center h-100">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                UDP
+                            </h5>
+
+                            <p class="card-text">
+                                Protocolo rápido.
+                            </p>
+
+                            <a href="pags/udp.html"
+                                class="btn btn-personalizado">
+
+                                Ver UDP
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="card tarjeta text-center h-100">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Comparación
+                            </h5>
+
+                            <p class="card-text">
+                                Conoce sus diferencias.
+                            </p>
+
+                            <a href="pags/comparacion.html"
+                                class="btn btn-personalizado">
+
+                                Comparar
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-3">
+
+                    <div class="card tarjeta text-center h-100">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Integrantes
+                            </h5>
+
+                            <p class="card-text">
+                                Conoce nuestro equipo.
+                            </p>
+
+                            <a href="pags/integrantes.html"
+                                class="btn btn-personalizado">
+
+                                Ver equipo
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="pie-pagina text-white text-center p-3">
+        Equipo 3 | Fundamentos de Redes
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js">
+    </script>
+
 </body>
+
 </html>
