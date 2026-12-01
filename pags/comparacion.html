@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Comparación TCP y UDP</title>
+
+    <link rel="icon" href="../img/Principal.jpg">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-personalizada">
+
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="../index.html">
+
+                <img src="../img/Principal.jpg"
+                    width="45"
+                    height="45"
+                    alt="Logotipo"
+                    class="rounded">
+
+                TCP y UDP
+
+            </a>
+
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="tcp.html">
+                            TCP
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="udp.html">
+                            UDP
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="comparacion.html">
+                            Comparación
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="integrantes.html">
+                            Integrantes
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <img src="../img/unid.jpg"
+                height="45"
+                alt="Logotipo de UNID"
+                class="rounded ms-3">
+
+        </div>
+
+    </nav>
+
+    <main class="container mt-5 mb-5">
+
+        <div class="contenido">
+
+            <h1 class="text-center titulo-principal mb-4">
+                Comparación entre TCP y UDP
+            </h1>
+
+            <p>
+                TCP y UDP son protocolos utilizados para transmitir información
+                a través de Internet. Aunque ambos permiten la comunicación
+                entre dispositivos, funcionan de manera diferente.
+            </p>
+
+            <div class="row g-4 comparacion">
+
+                <div class="col-md-6">
+
+                    <div class="tcp-panel text-center">
+
+                        <h3>
+                            TCP
+                        </h3>
+
+                        <svg class="ilustracion"
+                            viewBox="0 0 240 170"
+                            xmlns="http://www.w3.org/2000/svg">
+
+                            <rect x="25" y="15"
+                                width="175"
+                                height="105"
+                                rx="12"
+                                fill="#333333"
+                                transform="rotate(-5 110 65)" />
+
+                            <rect x="34" y="24"
+                                width="155"
+                                height="85"
+                                rx="7"
+                                fill="#d4d4d4"
+                                transform="rotate(-5 110 65)" />
+
+                            <path d="M110 42 L145 55 L140 91
+                                L110 110 L80 91 L75 55 Z"
+                                fill="#555555"
+                                stroke="#111111"
+                                stroke-width="4" />
+
+                            <path d="M94 75 L105 86 L128 62"
+                                fill="none"
+                                stroke="white"
+                                stroke-width="7"
+                                stroke-linecap="round" />
+
+                            <path d="M20 125 L205 110 L228 132
+                                L42 153 Z"
+                                fill="#777777"
+                                stroke="#222222"
+                                stroke-width="3" />
+
+                        </svg>
+
+                        <p>
+                            Es un protocolo que garantiza que los datos lleguen
+                            completos y en el orden correcto. También vuelve a
+                            enviar los datos si se pierden.
+                        </p>
+
+                        <strong>
+                            Se utiliza en:
+                        </strong>
+
+                        <p>
+                            Páginas web, correos electrónicos y transferencia
+                            de archivos.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-6">
+
+                    <div class="udp-panel text-center">
+
+                        <h3>
+                            UDP
+                        </h3>
+
+                        <svg class="ilustracion"
+                            viewBox="0 0 240 170"
+                            xmlns="http://www.w3.org/2000/svg">
+
+                            <path d="M43 65 Q35 42 59 40
+                                L85 35 Q120 24 155 35
+                                L181 40 Q205 43 198 70
+                                L184 123 Q178 144 159 132
+                                L132 110 L108 110 L80 132
+                                Q61 144 54 122 Z"
+                                fill="#555555"
+                                stroke="#111111"
+                                stroke-width="5" />
+
+                            <rect x="64" y="68"
+                                width="40"
+                                height="13"
+                                rx="3"
+                                fill="#d0d0d0" />
+
+                            <rect x="77" y="55"
+                                width="13"
+                                height="40"
+                                rx="3"
+                                fill="#d0d0d0" />
+
+                            <circle cx="156" cy="63"
+                                r="9"
+                                fill="#222222" />
+
+                            <circle cx="174" cy="80"
+                                r="9"
+                                fill="#999999" />
+
+                            <circle cx="138" cy="80"
+                                r="9"
+                                fill="#eeeeee" />
+
+                            <path d="M35 28 L10 28 M39 43 L17 51"
+                                stroke="#eeeeee"
+                                stroke-width="5"
+                                stroke-linecap="round" />
+
+                        </svg>
+
+                        <p>
+                            Es un protocolo que envía información rápidamente,
+                            sin comprobar si todos los datos llegaron correctamente.
+                        </p>
+
+                        <strong>
+                            Se utiliza en:
+                        </strong>
+
+                        <p>
+                            Videollamadas, videojuegos en línea y transmisiones
+                            en vivo.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <h3 class="mt-5 titulo-seccion">
+                Principales diferencias
+            </h3>
+
+            <div class="table-responsive">
+
+                <table class="table tabla-comparacion text-center">
+
+                    <thead>
+                        <tr>
+                            <th>Característica</th>
+                            <th>TCP</th>
+                            <th>UDP</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>Velocidad</td>
+                            <td>Generalmente más lento</td>
+                            <td>Generalmente más rápido</td>
+                        </tr>
+
+                        <tr>
+                            <td>Confiabilidad</td>
+                            <td>Entrega confiable</td>
+                            <td>No garantiza la entrega</td>
+                        </tr>
+
+                        <tr>
+                            <td>Confirmación</td>
+                            <td>Sí</td>
+                            <td>No</td>
+                        </tr>
+
+                        <tr>
+                            <td>Orden de datos</td>
+                            <td>Mantiene el orden</td>
+                            <td>No garantiza el orden</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <div class="comparacion-visual">
+
+                <h3 class="text-center mb-4">
+                    TCP vs UDP
+                </h3>
+
+                <div class="row text-center">
+
+                    <div class="col-md-5">
+
+                        <h3>
+                            TCP
+                        </h3>
+
+                        <p>
+                            Datos completos y ordenados.
+                        </p>
+
+                    </div>
+
+                    <div class="col-md-2">
+
+                        <h1 class="vs">
+                            VS
+                        </h1>
+
+                    </div>
+
+                    <div class="col-md-5">
+
+                        <h3>
+                            UDP
+                        </h3>
+
+                        <p>
+                            Datos rápidos sin comprobación.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="explicacion mt-4">
+
+                <p>
+                    <strong>En conclusión:</strong>
+                    TCP es ideal cuando se necesita que la información llegue
+                    completa y correctamente. UDP es mejor cuando se necesita
+                    rapidez y se puede tolerar la pérdida de algunos datos.
+                </p>
+
+            </div>
+
+            <div class="video-comparacion mt-4">
+
+                <h3 class="text-center mb-3">
+                    Video explicativo: TCP y UDP
+                </h3>
+
+                <p class="text-center">
+                    Aprende de forma sencilla las diferencias entre estos
+                    dos protocolos.
+                </p>
+
+                <div class="text-center">
+
+                    <a href="https://www.youtube.com/watch?v=4MSwQ9aIzq0"
+                        target="_blank"
+                        class="btn btn-personalizado">
+
+                        Ver video en YouTube
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="text-center mt-4">
+
+                <a href="../index.html"
+                    class="btn btn-personalizado">
+
+                    Regresar al inicio
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="pie-pagina text-white text-center p-3">
+        Equipo 3 | Fundamentos de Redes
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+</body>
+
+</html>
